@@ -1,0 +1,7 @@
+{
+  "name": "La Poste - Prospecteur Stratégique",
+  "description": "Outil d'analyse sectorielle pour identifier les opportunités commerciales pour les services La Poste (Colis, Collecte, Affranchissement) auprès des entreprises et particuliers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
